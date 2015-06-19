@@ -1,6 +1,6 @@
 MouseToggle:
 
-MouseToggle is the one-click solution for frequently switches your mouse buttons. from right-handed to left-handed. Use this on Windows' task bar for an extremely simple and fast way to switch mouse buttons. Application is especially useful for people suffering from carpal tunnel symptoms or for environments with many users.
+MouseToggle is the one-click solution for frequently switching your mouse buttons from right-handed to left-handed. Use this on Windows' task bar for an extremely simple and fast way to switch mouse buttons. Application is especially useful for people suffering from carpal tunnel symptoms or for environments with many users.
 
 1) To use, download the MouseToggle.exe file. 
 2) Save on your computer's file system, like: C:\Program Files\MouseToggle\MouseToggle.exe
